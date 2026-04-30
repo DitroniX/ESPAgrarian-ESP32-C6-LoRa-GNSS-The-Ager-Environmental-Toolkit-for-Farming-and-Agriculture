@@ -5,7 +5,7 @@
 
 [**For Latest Project Updates - Click Here**](https://github.com/DitroniX/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture?tab=readme-ov-file#updates)
 
-**NEW SDK BOARD** - Availability planned for April 2026.
+**NEW SDK BOARD** - Availability now planned for Q3 2026.
 
 ## Overview
 
@@ -18,6 +18,7 @@ The concept is based on [ESPRanger](https://github.com/DitroniX/ESPRanger-LoRa-G
 
 ## Updates
 
+-   26-04-27- Availability date moved.  Awaiting community feedback.
 -   26-02-27- Community Discussions [Opened](https://github.com/DitroniX/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture/discussions/2) 
 -   26-02-27- In Beta Initial Development 
 -   26-02-27 - Project Launched
