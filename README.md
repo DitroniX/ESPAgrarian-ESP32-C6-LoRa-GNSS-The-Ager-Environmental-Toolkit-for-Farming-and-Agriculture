@@ -4,10 +4,9 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/espagrarian/) · [Code docs](https://docs.ditronix.net/code/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture/) · [Discussions](https://github.com/DitroniX/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture/discussions)
+[Project overview](https://docs.ditronix.net/projects/espagrarian/) · [Code docs](https://docs.ditronix.net/code/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture/) · [Board updates](https://docs.ditronix.net/projects/espagrarian/Updates) · [Discussions](https://github.com/DitroniX/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture/discussions)
 <!-- /ditronix-guide-links -->
 
-[**For Latest Project Updates - Click Here**](https://github.com/DitroniX/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture?tab=readme-ov-file#updates)
 
 **NEW SDK BOARD** - Availability now planned for Q3 2026.
 

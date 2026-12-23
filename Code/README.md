@@ -10,7 +10,7 @@ Use this folder to explore the code and firmware for **ESPAgrarian**. Choose an 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/espagrarian/) · [Discussions](https://github.com/DitroniX/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture/discussions)
+[Project overview](https://docs.ditronix.net/projects/espagrarian/) · [Board updates](https://docs.ditronix.net/projects/espagrarian/Updates) · [Discussions](https://github.com/DitroniX/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture/discussions)
 <!-- /ditronix-guide-links -->
 
 This folder currently contains documentation. There are no example source files in this folder.
